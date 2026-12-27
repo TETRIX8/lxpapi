@@ -1,3 +1,9 @@
+# NewLXP API
+
+Собрал примеры работы с API NewLXP на Python. В репозитории есть отдельный скрипт для преподавателя.
+
+`#newlxp` `#api` `#python`
+
 <img src="https://media1.tenor.com/m/-CQoDnXfoTUAAAAC/api-zotac.gif" alt="Описание GIF">
 
 
